@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo EstéticaFlow</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">Demo comercial • Centro de estética</p>
+      <h1>Turnos + recordatorios + reactivación automática</h1>
+      <p class="sub">Una demo visual para mostrar cómo el centro puede llenar huecos, reducir ausencias y hacer que las clientas vuelvan solas.</p>
+      <a href="#flujo" class="btn">Ver recorrido</a>
+    </div>
+  </header>
+
+  <main class="container" id="flujo">
+    <section class="card">
+      <h2>1. Reserva premium</h2>
+      <div class="grid">
+        <div>
+          <label>Servicio</label>
+          <select>
+            <option>Lifting de pestañas</option>
+            <option>Limpieza facial</option>
+            <option>Masajes</option>
+          </select>
+        </div>
+        <div>
+          <label>Profesional</label>
+          <select>
+            <option>Sofi</option>
+            <option>Camila</option>
+          </select>
+        </div>
+        <div>
+          <label>Día</label>
+          <input type="date" />
+        </div>
+        <div>
+          <label>Hora</label>
+          <input type="time" />
+        </div>
+      </div>
+      <button class="btn" onclick="showStep('recordatorio')">Confirmar demo</button>
+    </section>
+
+    <section class="card hidden" id="recordatorio">
+      <h2>2. Recordatorio automático</h2>
+      <div class="chat">
+        <p>Hola Manuela 💫</p>
+        <p>Te recordamos tu sesión de lifting de pestañas mañana a las 17:00 con Sofi.</p>
+        <p>Te esperamos ✨</p>
+      </div>
+      <button class="btn" onclick="showStep('reactivacion')">Siguiente</button>
+    </section>
+
+    <section class="card hidden" id="reactivacion">
+      <h2>3. Reactivación de clientas</h2>
+      <div class="chat">
+        <p>Hola 💖 hace unas semanas no te vemos.</p>
+        <p>Te dejamos un beneficio especial del 15% para tu próxima sesión de skincare esta semana ✨</p>
+      </div>
+      <button class="btn" onclick="showStep('resena')">Siguiente</button>
+    </section>
+
+    <section class="card hidden" id="resena">
+      <h2>4. Pedido de reseña</h2>
+      <div class="chat">
+        <p>Gracias por venir ✨</p>
+        <p>Tu opinión nos ayuda muchísimo.</p>
+        <p>¿Nos dejás una reseña en Google? 💫</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
